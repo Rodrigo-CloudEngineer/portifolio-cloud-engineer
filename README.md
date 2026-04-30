@@ -1,8 +1,8 @@
-# 🌐 Portfólio Cloud Engineer — Rodrigo Nicacio
+#  Portfólio Cloud Engineer — Rodrigo Nicacio
 
 > Site de portfólio pessoal hospedado 100% na AWS com S3 + CloudFront
 
-🔗 **Acesso ao site:** https://dzdxiiplh66g0.cloudfront.net
+ **Acesso ao site:** https://dzdxiiplh66g0.cloudfront.net
 
 ![AWS](https://img.shields.io/badge/AWS-S3%20%2B%20CloudFront-orange?logo=amazon-aws)
 ![Status](https://img.shields.io/badge/status-online-brightgreen)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📋 Sobre o Projeto
+##  Sobre o Projeto
 
 Site estático de portfólio profissional hospedado na AWS, utilizando **Amazon S3** como origem
 e **Amazon CloudFront** como CDN global para entrega rápida, segura e com HTTPS em qualquer
@@ -21,7 +21,7 @@ na certificação **AWS Certified Cloud Practitioner**.
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 ```
 Usuário → CloudFront (CDN + HTTPS) → S3 Bucket (origem)
@@ -36,7 +36,7 @@ Usuário → CloudFront (CDN + HTTPS) → S3 Bucket (origem)
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - HTML5 / CSS3 / JavaScript
 - Amazon S3 — Static Website Hosting
@@ -45,7 +45,7 @@ Usuário → CloudFront (CDN + HTTPS) → S3 Bucket (origem)
 
 ---
 
-## ⚙️ Como Fazer o Deploy
+##  Como Fazer o Deploy
 
 ### Pré-requisitos
 - AWS CLI instalado e configurado (`aws configure`)
@@ -66,7 +66,7 @@ aws cloudfront create-invalidation \
 
 ---
 
-## 💰 Custo Estimado
+##  Custo Estimado
 
 | Serviço        | Custo aproximado       |
 |----------------|------------------------|
@@ -78,7 +78,7 @@ aws cloudfront create-invalidation \
 
 ---
 
-## 📚 O que Aprendi
+##  O que Aprendi
 
 - Hospedar sites estáticos com S3 é mais barato e escalável do que um servidor tradicional
 - CloudFront reduz a latência global e adiciona HTTPS de forma gratuita via ACM
@@ -87,7 +87,7 @@ aws cloudfront create-invalidation \
 
 ---
 
-## 📜 Certificações
+##  Certificações
 
 | Certificação                        | Emissor           |
 |-------------------------------------|-------------------|
@@ -96,7 +96,7 @@ aws cloudfront create-invalidation \
 
 ---
 
-## 👤 Autor
+##  Autor
 
 **Rodrigo Nicacio**  
 Cloud Engineer | AWS | FinOps  
